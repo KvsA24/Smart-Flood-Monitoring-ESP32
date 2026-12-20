@@ -10,8 +10,8 @@
 // TELEGRAM CONFIGURATION
 // =====================================================
 
-#define TELEGRAM_BOT_TOKEN "9050713103:AAGHys95pyF8LDjMQwwlEwS7n_Wrhj9Kxfk"
-#define TELEGRAM_CHAT_ID   "8597789905"
+#define TELEGRAM_BOT_TOKEN "YOUR_BOT_TOKEN"
+#define TELEGRAM_CHAT_ID   "YOUR_CHAT_ID"
 
 #define REPORT_INTERVAL_MS       300000UL
 #define ALERT_CHECK_INTERVAL_MS  1000UL
